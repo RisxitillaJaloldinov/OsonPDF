@@ -8,7 +8,7 @@ inglizcha, telefon mavzusiga (yorugʻ/qorongʻi) moslashadi.
 
 Eng soʻnggi versiyani yuklab oling va oʻrnating:
 
-**➡️ [OsonPDF.apk — soʻnggi versiya](https://github.com/RisxitillaJaloldinov/OsonPDF/releases/latest)**
+**➡️ [OsonPDF.apk — yuklab olish](https://github.com/RisxitillaJaloldinov/OsonPDF/raw/main/OsonPDF.apk)**
 
 Oʻrnatishda telefon "nomaʼlum manba"ga ruxsat soʻrasa, ruxsat bering. Keyingi
 yangilanishlar ilovaning oʻzida keladi.
