@@ -1,8 +1,8 @@
 # OsonPDF
 
-Telefon uchun yengil hujjat ilovasi: **PDF, Word, Excel, PowerPoint** va boshqa
+Telefon uchun REKLAMA VA OBUNALARSIZ yengil hujjat ilovasi: **PDF, Word, Excel, PowerPoint** va boshqa
 kerakli formatlarni ochadi hamda asosiy tahrirlash imkonini beradi. Oʻzbekcha va
-inglizcha, telefon mavzusiga (yorugʻ/qorongʻi) moslashadi.
+inglizcha.
 
 ## Oʻrnatish
 
@@ -23,8 +23,5 @@ yangilanishlar ilovaning oʻzida keladi.
 ## Maxfiylik
 
 Fayllaringiz faqat shu telefonda turadi — hech qayerga yuborilmaydi. Ilova
-internetga faqat ikki ish uchun chiqadi: yangilanishni tekshirish va anonim
-foydalanish maʼlumoti (qurilma turi, versiya, ochilgan vaqt — hujjatlaringiz
-emas).
-
+internetga faqat ikki ish uchun chiqadi: yangilanishni tekshirish uchun.
 _by Risxitilla_
